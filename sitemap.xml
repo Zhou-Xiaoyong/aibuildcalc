@@ -297,7 +297,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -642,7 +642,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/how-much-does-it-cost-to-refinish-hardwood-floors</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -732,7 +732,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/flooring/hardwood-calculator</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -757,7 +757,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/flooring/vinyl-flooring-calculator</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1222,7 +1222,12 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/christmas-light-strings-per-circuit</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aibuildcalc.com/blog/christmas-tree-hardwood-floor-damage</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
