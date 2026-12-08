@@ -237,7 +237,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/how-to-calculate-roof-square-footage</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -297,7 +297,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1072,7 +1072,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/siding/gutter-calculator</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1092,7 +1092,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/siding/vinyl-siding-calculator</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1222,12 +1222,17 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/christmas-light-strings-per-circuit</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/christmas-tree-hardwood-floor-damage</loc>
     <lastmod>2026-12-05</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aibuildcalc.com/blog/christmas-light-clips-per-100-feet-of-eave</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
