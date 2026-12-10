@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/how-many-btus-do-i-need-room-by-room-guide</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -297,7 +297,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -687,7 +687,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/how-much-does-it-cost-to-heat-a-house-for-thanksgiving</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1152,7 +1152,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/insulating-guest-room-over-garage-before-thanksgiving</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1222,7 +1222,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/christmas-light-strings-per-circuit</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1233,6 +1233,11 @@
   <url>
     <loc>https://aibuildcalc.com/blog/christmas-light-clips-per-100-feet-of-eave</loc>
     <lastmod>2026-12-08</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aibuildcalc.com/blog/heating-a-guest-bedroom-for-christmas-cost</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
