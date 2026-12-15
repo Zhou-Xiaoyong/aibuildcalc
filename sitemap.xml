@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/electrical/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -297,7 +297,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -532,7 +532,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/electrical/circuit-load-calculator</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/guest-bedroom-conversion-cost-before-thanksgiving</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1222,7 +1222,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/christmas-light-strings-per-circuit</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1237,12 +1237,17 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/heating-a-guest-bedroom-for-christmas-cost</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/how-much-plywood-for-a-christmas-gift-wrap-station</loc>
     <lastmod>2026-12-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aibuildcalc.com/blog/how-many-outlets-does-a-christmas-guest-room-need</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
