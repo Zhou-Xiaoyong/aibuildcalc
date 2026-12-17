@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/landscaping/</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -297,7 +297,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -907,7 +907,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/tools/landscaping/mulch-calculator</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1227,7 +1227,7 @@
   </url>
   <url>
     <loc>https://aibuildcalc.com/blog/christmas-tree-hardwood-floor-damage</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1248,6 +1248,11 @@
   <url>
     <loc>https://aibuildcalc.com/blog/how-many-outlets-does-a-christmas-guest-room-need</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aibuildcalc.com/blog/how-much-mulch-does-a-christmas-tree-make</loc>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
